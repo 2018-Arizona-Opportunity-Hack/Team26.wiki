@@ -1,0 +1,9 @@
+- tracks communication with each volunteer
+- statistics on volunteers
+  - check in check out
+  - personal data
+  - notes 
+- notifications about events
+  - user preferences (availability)
+  - text(remind) > email > auto phone
+- 
